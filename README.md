@@ -30,9 +30,13 @@ It demonstrates core concepts of Java programming and database connectivity.
 ## 📂 Project Structure
 
 Banking_Management_System/
+
 │
+
 ├── BMS.java # Main application file with Oracle JDBC connection
+
 ├── banking_tables.sql # SQL script for creating tables
+
 └── README.md # Project documentation
 
 ## 🗄️ Database Setup
