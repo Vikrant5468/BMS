@@ -39,8 +39,6 @@ Banking_Management_System/
 
 └── README.md # Project documentation
 
-## 🗄️ Database Setup
-
 ---
 
 ## 🗄️ Database Setup (Oracle)
